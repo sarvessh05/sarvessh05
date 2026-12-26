@@ -1,48 +1,142 @@
-![](banner.jpg)
+<p align="center">
+  <img src="assets/banner-light.svg" width="100%" alt="Sarvesh Ghotekar — Code. Craft. Curiosity." />
+</p>
 
-# Hi, I'm Sarvesh Ghotekar 👋
+<p align="center">
+  <a href="https://sarveshghotekar.in">
+    <img src="https://img.shields.io/badge/Portfolio-A87558?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/sarveshghotekar">
+    <img src="https://img.shields.io/badge/LinkedIn-30343B?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ghotekarsarvesh@gmail.com">
+    <img src="https://img.shields.io/badge/Email-30343B?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-**Computer Engineering student and software engineer from Nashik, India.**
-I build backend-heavy products, AI tools, and systems that have to keep working outside the happy path.
-I'm graduating in 2027 and applying for a Master's programme in Computer Science.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarveshghotekar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-A87558?style=flat&logo=googlechrome&logoColor=white)](https://sarvessh05.github.io/Portfolio/index.html)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ghotekarsarvesh@gmail.com)
+<p align="center">
+  Computer Engineering · Software Engineering · Product Development
+</p>
 
 ---
 
-## 🔭 What I'm working on
+## About me
 
-| Project | What it is | Stack |
-|---|---|---|
-| **The Print Spot** | Cloud-to-edge platform for self-serve printing kiosks. I built it solo, and it runs at live, revenue-generating locations. | FastAPI, React, TypeScript, Supabase, Razorpay |
-| **SAHAY** | Offline-first emergency mesh and response platform for places with no cellular coverage. | Kotlin, Jetpack Compose, FastAPI, PostGIS |
-| **Compass ERP** | Multi-tenant business management platform for small businesses. | FastAPI, React, PostgreSQL |
-| **SQL Detective** | A gamified SQL learning platform where you solve crime cases with queries. I'm also exploring it as educational-technology research. | Web, SQL |
+I'm Sarvesh, a Computer Engineering student and software
+engineer based in Nashik, India.
 
-## 🧱 Selected work
+I build backend-heavy products, applied AI tools and
+offline-first systems. I enjoy taking an idea from its
+first architecture diagram to a deployed product that
+people actually use.
 
-- **DocuMind Enterprise:** retrieval-augmented question answering over large PDF collections, with source citations (Pinecone, Groq, Docker).
-- **StatBot Pro:** natural-language data analysis for CSV and Excel files, with validated execution of AI-generated code (FastAPI, Pandas, React).
-- **Energy-meter test automation:** Python automation for industrial meter testing, built during my internship at Rishabh Instruments. It runs up to 20 meters per execution instead of 4 by hand.
+- Building cloud-to-edge platforms and distributed systems.
+- Working primarily with Python, TypeScript and Kotlin.
+- Graduating in 2027 and pursuing a Master's in Computer Science.
+- Interested in reliable software, applied AI and product engineering.
 
-## 🛠️ Tech stack
+## Featured projects
 
-**Languages:** Python · Java · JavaScript · TypeScript · Kotlin · SQL
-**Frontend:** React · Next.js · Tailwind CSS · HTML/CSS
-**Backend:** FastAPI · Django · Node.js / Express · REST APIs
-**Data and AI:** PostgreSQL · PostGIS · Supabase · SQLite · RAG · Pandas
-**Tools:** Git · Docker · Vercel · Render
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://theprintspot.in">
+        <img src="assets/projects/print-spot.webp" width="100%" alt="The Print Spot" />
+      </a>
+      <h3><a href="https://theprintspot.in">The Print Spot</a></h3>
+      <p>Cloud-to-edge printing platform powering
+      self-service kiosks at live commercial locations.</p>
+      <p><sub>FastAPI · React · Supabase · Razorpay</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/projects/sahay.webp" width="100%" alt="SAHAY" />
+      <h3>SAHAY</h3>
+      <p>Offline-first emergency response platform
+      designed for areas without cellular coverage.</p>
+      <p><sub>Kotlin · Jetpack Compose · FastAPI · PostGIS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/projects/documind.webp" width="100%" alt="DocuMind Enterprise" />
+      <h3>DocuMind Enterprise</h3>
+      <p>Enterprise document intelligence with
+      retrieval-augmented generation and source citations.</p>
+      <p><sub>FastAPI · React · Pinecone · Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/projects/sql-detective.webp" width="100%" alt="SQL Detective" />
+      <h3>SQL Detective</h3>
+      <p>Learn SQL by solving fictional crime cases
+      through database queries and investigation.</p>
+      <p><sub>SQL · Web Development · EdTech</sub></p>
+    </td>
+  </tr>
+</table>
 
-## 🔬 Interests
+## Industry experience
 
-Applied AI, distributed systems, reliable and offline-first software, and educational technology.
+<table>
+  <tr>
+    <td valign="top" width="25%"><b>Rishabh Instruments</b></td>
+    <td>
+      <b>Python Development Intern</b><br>
+      Automated industrial energy-meter testing with
+      25 Python scripts, supporting up to 20 meters
+      per execution.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Infotact Solutions</b></td>
+    <td>
+      <b>Python Development Intern</b><br>
+      Built AI-powered document intelligence and
+      natural-language data analysis applications.
+    </td>
+  </tr>
+</table>
 
-## 💬 Ask me about
+## Engineering stack
 
-Building and deploying a product solo, printer and hardware integration, RAG systems, and turning a side project into something people actually use.
+<table>
+  <tr>
+    <td width="25%"><b>Languages</b></td>
+    <td>Python · TypeScript · JavaScript · Kotlin · SQL · Java</td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>React · Next.js · Tailwind CSS · Vite</td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>FastAPI · Django · Node.js · Express · REST APIs</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>PostgreSQL · PostGIS · Supabase · SQLite · Pinecone</td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; ML</b></td>
+    <td>RAG · Embeddings · LLM Integration · Pandas</td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>Docker · Git · Nginx · Vercel · Render</td>
+  </tr>
+</table>
 
-## 📫 Reach me
+## Beyond the code
 
-The fastest way is [email](mailto:ghotekarsarvesh@gmail.com) or [LinkedIn](https://linkedin.com/in/sarveshghotekar).
+- Vice President, FESA.
+- Student event leadership and induction programmes.
+- Research interests in distributed systems,
+  applied AI and educational technology.
+
+## Let's connect
+
+Open to software engineering opportunities,
+collaborations and meaningful product development.
+
+<p align="center">
+  <b>Code. Craft. Curiosity.</b>
+</p>
