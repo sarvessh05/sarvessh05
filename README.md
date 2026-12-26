@@ -1,142 +1,80 @@
 <p align="center">
-  <img src="assets/banner-light.svg" width="100%" alt="Sarvesh Ghotekar — Code. Craft. Curiosity." />
+  <img src="assets/banner.png" width="100%" alt="Code. Craft. Curiosity — Sarvesh Ghotekar">
 </p>
 
 <p align="center">
-  <a href="https://sarveshghotekar.in">
-    <img src="https://img.shields.io/badge/Portfolio-A87558?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/sarveshghotekar">
-    <img src="https://img.shields.io/badge/LinkedIn-30343B?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ghotekarsarvesh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-30343B?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://sarvessh05.github.io/Portfolio/index.html"><img src="assets/links/portfolio.png" height="36" alt="Portfolio: sarveshghotekar.in"></a>
+  <a href="https://linkedin.com/in/sarveshghotekar"><img src="assets/links/linkedin.png" height="36" alt="LinkedIn"></a>
+  <a href="mailto:ghotekarsarvesh@gmail.com"><img src="assets/links/email.png" height="36" alt="Email"></a>
 </p>
 
-<p align="center">
-  Computer Engineering · Software Engineering · Product Development
-</p>
+I'm **Sarvesh Ghotekar**, a final-year Computer Engineering student at SPPU (graduating 2027) from Nashik, India, applying for a Master's programme in Computer Science[cite: 5]. I build backend-heavy products, AI tools, and systems that have to keep working outside the happy path.
 
----
-
-## About me
-
-I'm Sarvesh, a Computer Engineering student and software
-engineer based in Nashik, India.
-
-I build backend-heavy products, applied AI tools and
-offline-first systems. I enjoy taking an idea from its
-first architecture diagram to a deployed product that
-people actually use.
-
-- Building cloud-to-edge platforms and distributed systems.
-- Working primarily with Python, TypeScript and Kotlin.
-- Graduating in 2027 and pursuing a Master's in Computer Science.
-- Interested in reliable software, applied AI and product engineering.
-
-## Featured projects
+## Featured systems
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://theprintspot.in">
-        <img src="assets/projects/print-spot.webp" width="100%" alt="The Print Spot" />
-      </a>
-      <h3><a href="https://theprintspot.in">The Print Spot</a></h3>
-      <p>Cloud-to-edge printing platform powering
-      self-service kiosks at live commercial locations.</p>
-      <p><sub>FastAPI · React · Supabase · Razorpay</sub></p>
+      <img src="assets/projects/printspot.webp" width="100%" alt="The Print Spot self-serve kiosk platform">
+      <h3><img src="assets/logos/printspot.png" width="26" height="26" align="absmiddle" alt="">&nbsp; The Print Spot</h3>
+      <p>Cloud-to-edge platform for self-serve printing kiosks running at live, revenue-generating locations[cite: 5]. Built solo with real-time Windows spooler monitoring, zero-secrets device auth, mixed colour/B&amp;W printing, and Razorpay billing[cite: 5].</p>
+      <p><sub><b>FastAPI</b> · React · TypeScript · Supabase · Razorpay[cite: 5]</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/projects/sahay.webp" width="100%" alt="SAHAY" />
-      <h3>SAHAY</h3>
-      <p>Offline-first emergency response platform
-      designed for areas without cellular coverage.</p>
-      <p><sub>Kotlin · Jetpack Compose · FastAPI · PostGIS</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/documind.webp" width="100%" alt="DocuMind Enterprise" />
-      <h3>DocuMind Enterprise</h3>
-      <p>Enterprise document intelligence with
-      retrieval-augmented generation and source citations.</p>
-      <p><sub>FastAPI · React · Pinecone · Docker</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/sql-detective.webp" width="100%" alt="SQL Detective" />
-      <h3>SQL Detective</h3>
-      <p>Learn SQL by solving fictional crime cases
-      through database queries and investigation.</p>
-      <p><sub>SQL · Web Development · EdTech</sub></p>
+      <img src="assets/projects/sahay.webp" width="100%" alt="SAHAY offline emergency mesh app">
+      <h3><img src="assets/logos/sahay.png" width="26" height="26" align="absmiddle" alt="">&nbsp; SAHAY</h3>
+      <p>Offline-first emergency mesh and response platform for places with no cellular coverage[cite: 5]. Uses delay-tolerant store-carry-forward messaging, structured SOS triage, hazard mapping, and responder coordination[cite: 5].</p>
+      <p><sub><b>Kotlin</b> · Jetpack Compose · Room · FastAPI · PostGIS · BLE/Wi-Fi[cite: 5]</sub></p>
     </td>
   </tr>
 </table>
 
-## Industry experience
+## Selected work &amp; engineering
 
 <table>
   <tr>
-    <td valign="top" width="25%"><b>Rishabh Instruments</b></td>
-    <td>
-      <b>Python Development Intern</b><br>
-      Automated industrial energy-meter testing with
-      25 Python scripts, supporting up to 20 meters
-      per execution.
-    </td>
+    <td width="64" align="center"><img src="assets/logos/documind.png" width="36" height="36" alt=""></td>
+    <td><b>DocuMind Enterprise</b><br>Retrieval-augmented question answering over large PDF collections with hybrid search, streaming responses, and source citations (Pinecone, Groq, Docker)[cite: 5].</td>
   </tr>
   <tr>
-    <td valign="top"><b>Infotact Solutions</b></td>
-    <td>
-      <b>Python Development Intern</b><br>
-      Built AI-powered document intelligence and
-      natural-language data analysis applications.
-    </td>
+    <td width="64" align="center"><img src="assets/logos/compass.png" width="36" height="36" alt=""></td>
+    <td><b>Compass ERP</b><br>Modular, multi-tenant business management platform for small businesses, in active development (FastAPI, React, PostgreSQL, Neon)[cite: 5].</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/rishabh.png" width="36" height="36" alt=""></td>
+    <td><b>Rishabh Instruments — Test Automation</b><br>Automated end-to-end industrial energy-meter testing in Python, running up to 20 meters per execution compared with 4 manually[cite: 5].</td>
   </tr>
 </table>
 
-## Engineering stack
+## Also built
+
+- **StatBot Pro:** Autonomous data analysis agent turning natural-language questions on CSV/Excel files into validated Python execution and charts (`FastAPI`, `Pandas`, `React`)[cite: 5].
+- **SQL Detective:** Gamified SQL learning platform where you solve crime cases with queries; exploring it as educational-technology research (`Web`, `SQL`)[cite: 5].
+- **AI &amp; Job Market Review:** Co-author and presenter at the National Conference on _Applications of Artificial Intelligence in Engineering_ (April 2025)[cite: 5].
+
+## Stack
+
+Python and FastAPI first for backends and data pipelines, paired with TypeScript/React and Kotlin where the surface demands it.
 
 <table>
   <tr>
-    <td width="25%"><b>Languages</b></td>
-    <td>Python · TypeScript · JavaScript · Kotlin · SQL · Java</td>
+    <td width="22%"><b>Languages</b></td>
+    <td width="78%"><img src="assets/stack/languages.png" width="100%" alt="Python, Java, JavaScript, TypeScript, Kotlin, SQL"></td>
   </tr>
   <tr>
-    <td><b>Frontend</b></td>
-    <td>React · Next.js · Tailwind CSS · Vite</td>
+    <td width="22%"><b>Backend &amp; APIs</b></td>
+    <td width="78%"><img src="assets/stack/backend.png" width="100%" alt="FastAPI, Django, Node.js, Express.js, REST APIs, JWT"></td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td>FastAPI · Django · Node.js · Express · REST APIs</td>
+    <td width="22%"><b>Data &amp; AI</b></td>
+    <td width="78%"><img src="assets/stack/data-ai.png" width="100%" alt="PostgreSQL, PostGIS, Supabase, SQLite, Pandas, RAG"></td>
   </tr>
   <tr>
-    <td><b>Data</b></td>
-    <td>PostgreSQL · PostGIS · Supabase · SQLite · Pinecone</td>
-  </tr>
-  <tr>
-    <td><b>AI &amp; ML</b></td>
-    <td>RAG · Embeddings · LLM Integration · Pandas</td>
-  </tr>
-  <tr>
-    <td><b>Infrastructure</b></td>
-    <td>Docker · Git · Nginx · Vercel · Render</td>
+    <td width="22%"><b>Frontend &amp; Mobile</b></td>
+    <td width="78%"><img src="assets/stack/frontend.png" width="100%" alt="React, Next.js, Tailwind CSS, HTML5, CSS3, Jetpack Compose"></td>
   </tr>
 </table>
 
-## Beyond the code
+## Reach me
 
-- Vice President, FESA.
-- Student event leadership and induction programmes.
-- Research interests in distributed systems,
-  applied AI and educational technology.
-
-## Let's connect
-
-Open to software engineering opportunities,
-collaborations and meaningful product development.
-
-<p align="center">
-  <b>Code. Craft. Curiosity.</b>
-</p>
+Open to conversations about backend and distributed systems, solo product shipping, hardware/kiosk integration, RAG systems, and Fall '27 CS Master's research. The fastest way to reach me is [email](mailto:ghotekarsarvesh@gmail.com) or [LinkedIn](https://linkedin.com/in/sarveshghotekar)[cite: 5].
